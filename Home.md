@@ -29,5 +29,6 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Programming Paradigms](https://cs.lmu.edu/~ray/notes/paradigms/), [also on Wikipedia](https://en.wikipedia.org/wiki/Programming_paradigm)
 
 ## Books
+ - [The Ronimo Coding Methodology](https://www.gamasutra.com/blogs/JoostVanDongen/20170703/300968/The_Ronimo_coding_methodology.php)
  - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
 `If you want to know how engines work under the hood, and get your hands dirty!`
