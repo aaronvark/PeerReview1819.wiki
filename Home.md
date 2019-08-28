@@ -26,4 +26,4 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 ----
 
 # External Sources
-
+- [Programming Paradigms](https://cs.lmu.edu/~ray/notes/paradigms/)
