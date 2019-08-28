@@ -30,3 +30,4 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 ## Books
  - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
+    If you want to know how engines work under the hood, and might want to get your hands dirty!
