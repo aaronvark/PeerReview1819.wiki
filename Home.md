@@ -2,10 +2,10 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 # Presentations
 ## Week 1
-[Kick Off](https://docs.google.com/presentation/d/17yZajpVE6hzeo_bgYexV81DjTWbpVpQ71WB2zc_e3XY/edit?usp=sharing)
-[Intro to GIT](https://docs.google.com/presentation/d/1_xaGAWdHgQPmSE-UFTJw53GLNKEPLIN-LfhO8nFI8WM/edit?usp=sharing)
-[Intro to UML]()
-[Intro to Design Patterns in Game Programming](https://docs.google.com/presentation/d/1HewHkAqXMZob3GeBMbhDb__C7qWDbX5G2agc27QQ_t4/edit?usp=sharing)
+- [Kick Off](https://docs.google.com/presentation/d/17yZajpVE6hzeo_bgYexV81DjTWbpVpQ71WB2zc_e3XY/edit?usp=sharing)
+- [Intro to GIT](https://docs.google.com/presentation/d/1_xaGAWdHgQPmSE-UFTJw53GLNKEPLIN-LfhO8nFI8WM/edit?usp=sharing)
+- [Intro to UML]()
+- [Intro to Design Patterns in Game Programming](https://docs.google.com/presentation/d/1HewHkAqXMZob3GeBMbhDb__C7qWDbX5G2agc27QQ_t4/edit?usp=sharing)
 
 ## Week 2
 
