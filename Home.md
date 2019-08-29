@@ -27,6 +27,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 # External Sources
 - [Programming Paradigms](https://cs.lmu.edu/~ray/notes/paradigms/), [also on Wikipedia](https://en.wikipedia.org/wiki/Programming_paradigm)
+- [A Brief History of OOP](http://web.eecs.utk.edu/~huangj/CS302S04/notes/oo-intro.html)
 
 ## Books
  - [The Ronimo Coding Methodology](https://www.gamasutra.com/blogs/JoostVanDongen/20170703/300968/The_Ronimo_coding_methodology.php) `don't forget to read some of the comments!`
