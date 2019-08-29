@@ -31,9 +31,9 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/)`great overall source on game programming (mostly C++)`
 - [The Exceptional Beauty of Doom 3's Source Code](https://kotaku.com/the-exceptional-beauty-of-doom-3s-source-code-5975610)`Great article about all the little things that often get lost in bigger projects`
 - [Git for Absolute Beginners](https://www.freecodecamp.org/news/an-introduction-to-git-for-absolute-beginners-86fa1d32ff71/)
-
-## Books
  - [The Ronimo Coding Methodology](https://www.gamasutra.com/blogs/JoostVanDongen/20170703/300968/The_Ronimo_coding_methodology.php) `don't forget to read some of the comments!`
  - [The Ronimo Coding Styleguide](http://joostdevblog.blogspot.com/2017/07/the-ronimo-coding-style-guide.html)
+
+## Books
  - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
 `If you want to know how engines work under the hood, and get your hands dirty!`
