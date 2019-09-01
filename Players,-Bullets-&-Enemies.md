@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/aaronvark/PeerReview1819/wiki)
 ## Players, Bullets & Enemies
-<pre>
+```csharp
 class Player {
     public Gun myGun;
     public Player() {
@@ -14,7 +14,6 @@ class Player {
         //success!
     }
 }
-
 class Gun {
     Player myOwner;
     public Gun( Player _owner ) {
@@ -49,4 +48,4 @@ class Enemy {
         return ( health <= 0 );
     }
 }
-</pre>
+```
