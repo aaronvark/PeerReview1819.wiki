@@ -14,6 +14,7 @@ class Player {
         //success!
     }
 }
+
 class Gun {
     Player myOwner;
     public Gun( Player _owner ) {
