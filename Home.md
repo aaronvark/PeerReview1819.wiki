@@ -16,8 +16,8 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 # Code Snippets
 
 ## Week 1
-[Players, Bullets & Enemies](https://github.com/aaronvark/PeerReview1819/wiki/Players,-Bullets-&-Enemies)
-[Clickable Interface](https://github.com/aaronvark/PeerReview1819/wiki/Clickable-Interface)
+- [Players, Bullets & Enemies](https://github.com/aaronvark/PeerReview1819/wiki/Players,-Bullets-&-Enemies)
+- [Clickable Interface](https://github.com/aaronvark/PeerReview1819/wiki/Clickable-Interface)
 
 ## Week 2
 
