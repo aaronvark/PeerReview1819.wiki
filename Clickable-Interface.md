@@ -1,7 +1,6 @@
 This **interface declaration** contains a **function prototype**. It does not *define a body* but it does declare the *return type* (void), *name* (Click), and *parameters* ().
 ```csharp
 public interface IClickable {
-   
     void Click();
 }
 ```
