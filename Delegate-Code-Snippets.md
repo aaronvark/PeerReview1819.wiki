@@ -1,3 +1,4 @@
+Here is an example meant to make it as obvious as possible what parts are **user defined** and what parts are **C# format**
 ```csharp
 // 1. Declare a delegate type [StupidName], linked to a specific function signature [float ...( int, float )]
 public delegate float StupidName( int variableName, float someOtherVariable );
@@ -21,4 +22,9 @@ public class SomeClass : MonoBehaviour {
         //does something!
     }
 }
+``` 
+
+Here is a more practical example, which represents an Observer Pattern
+```csharp
+
 ```
