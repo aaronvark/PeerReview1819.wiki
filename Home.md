@@ -19,7 +19,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Players, Bullets & Enemies](https://github.com/aaronvark/PeerReview1819/wiki/Players,-Bullets-&-Enemies)
 - [Clickable Interface](https://github.com/aaronvark/PeerReview1819/wiki/Clickable-Interface)
 - [Delegates Code Snippets](https://github.com/aaronvark/PeerReview1819/wiki/Delegate-Code-Snippets)
-- (**UnityPackage**)[Singleton + Observer Example](http://pong.hku.nl/~aaron.oostdijk/)
+- (**UnityPackage**) [Singleton + Observer Example](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/walking_around.unitypackage)
 
 ## Week 2
 
