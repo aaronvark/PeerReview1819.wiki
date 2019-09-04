@@ -34,6 +34,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Git for Absolute Beginners](https://www.freecodecamp.org/news/an-introduction-to-git-for-absolute-beginners-86fa1d32ff71/)
  - [The Ronimo Coding Methodology](https://www.gamasutra.com/blogs/JoostVanDongen/20170703/300968/The_Ronimo_coding_methodology.php) `don't forget to read some of the comments!`
  - [The Ronimo Coding Styleguide](http://joostdevblog.blogspot.com/2017/07/the-ronimo-coding-style-guide.html)
+ - [Google Presentation about API Design](https://www.youtube.com/watch?v=heh4OeB9A-c)
 
 ## Books
  - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
