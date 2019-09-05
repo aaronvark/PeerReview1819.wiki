@@ -10,7 +10,7 @@ We can indicate that the type SomeClass **implements** the interface IClickable,
 ```csharp
 public class SomeClass : MonoBehaviour, IClickable {
     // Note that the function is public. All interface implementations must be public.
-    public void Click() {
+    public void Click(int xName, int yName) {
         //TODO: do something!
     }
 }
