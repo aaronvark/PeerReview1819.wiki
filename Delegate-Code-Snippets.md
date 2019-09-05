@@ -9,13 +9,18 @@ public class SomeClass : MonoBehaviour {
     
     private void Start() {
         // 3. Store a function reference [the function name with ()] inside of the delegate instance
-        myDelegateInstance = MyFunction;
+        myDelegateInstance += MyFunction;
+    }
+
+    private void OnDestroy() {
+        // 3. Store a function reference [the function name with ()] inside of the delegate instance
+        myDelegateInstance -= MyFunction;
     }
 
     private void Update() {
         // 4. Call the delegate instance (as if it was a function)
         // this null check is useful, because delegate instances can be empty
-        if ( myDelegateInstance != null ) myDelegateInstance();
+        if ( myDelegateInstance != null ) myDelegateInstance(1, 2f);
     }
     
     private float MyFunction( int variableNames, float doNotMatter ) {
