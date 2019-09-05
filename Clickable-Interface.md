@@ -1,7 +1,7 @@
 This **interface declaration** contains a **function prototype**. It does not *define a body* but it does declare the *return type* (void), *name* (Click), and *parameters* ().
 ```csharp
 public interface IClickable {
-    void Click();
+    void Click(int x, int y);
 }
 ```
 We can indicate that the type SomeClass **implements** the interface IClickable, which is done similarly to how you indicate it **inherits** from MonoBehaviour.
