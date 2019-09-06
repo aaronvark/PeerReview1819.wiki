@@ -43,3 +43,27 @@ public class SomeClass : MonoBehaviour
     }
 }
 ```
+
+A similar example, but here indicating that the base call does not necessarily go only a single step up, if the direct super class doesn't implement this particular function.
+
+public class UIElement
+{
+    public virtual void RightClick()
+    {
+        //register that a RightClick happened, to block any UI behind from reacting
+    }
+}
+
+public class UIButton : UIElement
+{
+
+}
+
+public class InformationButton : UIButton
+{
+    public override void RightClick()
+    {
+        //display special info related to this button
+        base.RightClick();
+    }
+}
