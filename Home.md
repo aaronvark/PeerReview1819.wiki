@@ -22,7 +22,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Delegates Code Snippets](https://github.com/aaronvark/PeerReview1819/wiki/Delegate-Code-Snippets)
 - (**UnityPackage**) [Singleton + Observer Example](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/walking_around.unitypackage)
 - [PolyMorphism Examples](https://github.com/aaronvark/PeerReview1819/wiki/Polymorphism-Examples)
-- [Generics Examples]()
+- [Generics Examples](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Examples)
 
 ## Week 2
 
