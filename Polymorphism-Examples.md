@@ -46,6 +46,7 @@ public class SomeClass : MonoBehaviour
 
 A similar example, but here indicating that the base call does not necessarily go only a single step up, if the direct super class doesn't implement this particular function.
 
+```csharp
 public class UIElement
 {
     public virtual void RightClick()
@@ -67,3 +68,4 @@ public class InformationButton : UIButton
         base.RightClick();
     }
 }
+```
