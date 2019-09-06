@@ -63,3 +63,9 @@ public class ThingKeeperInt : IThingKeeper<int>
     }
 }
 ```
+
+So now you must be thinking... but *why on earth would I use this?*, good question! Here's a more practical example.
+
+```csharp
+
+```
