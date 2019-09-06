@@ -6,6 +6,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Intro to GIT](https://docs.google.com/presentation/d/1_xaGAWdHgQPmSE-UFTJw53GLNKEPLIN-LfhO8nFI8WM/edit?usp=sharing)
 - [Intro to UML](https://docs.google.com/presentation/d/19X3SApNwKjEaAKgkAau3KkbfWLOEJ-4bj3giVc1cGPA/edit?usp=sharing)
 - [Intro to Design Patterns in Game Programming](https://docs.google.com/presentation/d/1HewHkAqXMZob3GeBMbhDb__C7qWDbX5G2agc27QQ_t4/edit?usp=sharing)
+- [Intro to Game Architecture](https://docs.google.com/presentation/d/1Z1RVSdb9MU9ZmIes25ftKiCF-AG7AqqKxG8NMBbwJn8/edit?usp=sharing)
 
 ## Week 2
 
