@@ -1,4 +1,5 @@
-This is a basic class-based Finite State Machine, that relies on states that handle input internally. It also does not define transitions ahead of time, but lets states themselves control transition flow. This makes it less visible up-front which transitions are happening, and means you need to be careful that states don't become too large or gain too many transitions.
+This is a basic class-based Finite State Machine, that relies on states that handle input internally. It also does not define transitions ahead of time, but lets states themselves control transition flow. This makes it less visible up-front which transitions are happening, and means you need to be careful that states don't become too large or gain too many transitions. Another limiting factor is the fact states are new()'d when transited to, meaning that this setup is not recommended for states managing data.
+
 ```csharp
 public delegate void SimpleStateEvent(ISimpleState state);
 
