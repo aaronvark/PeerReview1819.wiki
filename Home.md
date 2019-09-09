@@ -21,11 +21,11 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Clickable Interface](https://github.com/aaronvark/PeerReview1819/wiki/Clickable-Interface)
 - [Delegates Code Snippets](https://github.com/aaronvark/PeerReview1819/wiki/Delegate-Code-Snippets)
 - (**UnityPackage**) [Singleton + Observer Example](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/walking_around.unitypackage)
-- [PolyMorphism Examples](https://github.com/aaronvark/PeerReview1819/wiki/Polymorphism-Examples)
-- [Generics Examples](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Examples)
 
 ## Week 2
-
+- [Simple Finite State Machine](https://github.com/aaronvark/PeerReview1819/wiki/Simple-FSM)
+- [PolyMorphism Examples](https://github.com/aaronvark/PeerReview1819/wiki/Polymorphism-Examples)
+- [Generics Examples](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Examples)
 
 ## Week 3
 
