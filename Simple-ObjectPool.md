@@ -21,7 +21,8 @@ public class SimpleObjectPool
 
     public GameObject GetNext()
     {
-        GameObject obj = pool[currentIndex++];
+        GameObject obj = pool[currentIndex];
+        currentIndex = ++currentIndex % pool.Count;
         obj.SetActive(true);
         return obj;
     }
