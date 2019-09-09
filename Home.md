@@ -9,6 +9,8 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Intro to Game Architecture](https://docs.google.com/presentation/d/1Z1RVSdb9MU9ZmIes25ftKiCF-AG7AqqKxG8NMBbwJn8/edit?usp=sharing)
 
 ## Week 2
+- [abstract, Polymorphism & Generics](https://docs.google.com/presentation/d/1ywTJokpVaEFdcXPiHZN_iWOSFb__0imtLwYwMdg4ha0/edit?usp=sharing)
+- [Finite State Machines & Object Pools](https://docs.google.com/presentation/d/1KPxCh6PnWCeVhQkfDFuEhL3REEoz28YqLNnG5wpMAis/edit?usp=sharing)
 
 ## Week 3
 
