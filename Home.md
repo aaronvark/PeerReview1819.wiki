@@ -1,5 +1,7 @@
 Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are also linked from presentations), and the presentations themselves.
 
+- [GOOGLE SHEET](https://docs.google.com/spreadsheets/d/1-j_6auCkrXkHUdt-A4xTnCCHVi-vd5MyDxN1w2eNkww/edit?usp=sharing)
+
 # Presentations
 ## Week 1
 - [Kick Off](https://docs.google.com/presentation/d/17yZajpVE6hzeo_bgYexV81DjTWbpVpQ71WB2zc_e3XY/edit?usp=sharing)
