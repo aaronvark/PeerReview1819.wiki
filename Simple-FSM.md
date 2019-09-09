@@ -19,6 +19,14 @@ public class SimpleFSM
         SwitchState(firstState);
     }
 
+    public void Update()
+    {
+        if ( currentState != null )
+        {
+            currentState.Run();
+        }
+    }
+
     public void SwitchState(ISimpleState _newState)
     {
         //clean up
