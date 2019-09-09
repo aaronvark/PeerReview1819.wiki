@@ -35,6 +35,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 ----
 
 # External Sources
+# Week 1
 - [Programming Paradigms](https://cs.lmu.edu/~ray/notes/paradigms/), [also on Wikipedia](https://en.wikipedia.org/wiki/Programming_paradigm)
 - [A Brief History of OOP](http://web.eecs.utk.edu/~huangj/CS302S04/notes/oo-intro.html)
 - [Game Programming Patterns](http://gameprogrammingpatterns.com/)`great overall source on game programming (mostly C++)`
@@ -43,6 +44,11 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
  - [The Ronimo Coding Methodology](https://www.gamasutra.com/blogs/JoostVanDongen/20170703/300968/The_Ronimo_coding_methodology.php) `don't forget to read some of the comments!`
  - [The Ronimo Coding Styleguide](http://joostdevblog.blogspot.com/2017/07/the-ronimo-coding-style-guide.html)
  - [Google Presentation about API Design](https://www.youtube.com/watch?v=heh4OeB9A-c) `especially the first half is interesting`
+
+# Week 2
+- [Article about implementing Finite State Machine in Unity](https://blog.theknightsofunity.com/finite-state-machine-part-1/)
+- [Article about Object Pools, with considerations and implementation example](https://gameprogrammingpatterns.com/object-pool.html)
+- [Refactoring page on SourceMaking.com](https://sourcemaking.com/refactoring)
 
 ## Books
  - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
