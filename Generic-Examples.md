@@ -67,5 +67,27 @@ public class ThingKeeperInt : IThingKeeper<int>
 So now you must be thinking... but *why on earth would I use this?*, good question! Here's a more practical example.
 
 ```csharp
+//here we enforce that this pool will always want a component type to work with
+public class ObjectPool<T> where T : Component
+{
+    List<T> objects;
+    public ObjectPool<T>( Object prefab, int size )
+    {
+        if ( prefab.GetComponent<T>() == null )
+        {
+            throw new NullReferenceException("Prefab does not contain component of type "+typeof(T).ToString());
+        }
+        
+        objects = new List<T>(size);
+        for( int i = 0; i < size; ++i )
+        {
+            objects.Add( GameObject.Instantiate(prefab).GetComponent<T> );
+        }    
+    }
+}
 
+public class Gun
+{
+    
+}
 ```
