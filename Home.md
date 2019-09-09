@@ -31,6 +31,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Generics Examples](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Examples)
 - [Simple Finite State Machine](https://github.com/aaronvark/PeerReview1819/wiki/Simple-FSM)
 - [Simple Object Pool](https://github.com/aaronvark/PeerReview1819/wiki/Simple-ObjectPool)
+- [Generic Object Pool](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Object-Pool---abstract-PoolableBehaviour)
 
 ## Week 3
 
