@@ -67,27 +67,84 @@ public class ThingKeeperInt : IThingKeeper<int>
 So now you must be thinking... but *why on earth would I use this?*, good question! Here's a more practical example.
 
 ```csharp
-//here we enforce that this pool will always want a component type to work with
-public class ObjectPool<T> where T : Component
+public interface IObjectPooler
 {
-    List<T> objects;
-    public ObjectPool<T>( Object prefab, int size )
+    void Return(PoolableBehaviour c);
+}
+
+public class ObjectPool<T> : IObjectPooler where T : PoolableBehaviour
+{
+    private GameObject prefab;
+    private int size = 0;
+
+    //useful for fixed sizes, or growing sets
+    // biggest issue here is: what size of pool do we allow?
+    //                         should it just grow indefinitely? or not at all?
+    // private List<T> objects;
+    // private int index = 0;
+
+    //useful for fixed size, fetch & return structures
+    // biggest issue here is: how do objects get returned??
+    private Stack<T> objectStack;
+
+    public ObjectPool(GameObject _prefab, int _size )
     {
-        if ( prefab.GetComponent<T>() == null )
+        if (_prefab.GetComponent<T>() == null )
         {
-            throw new NullReferenceException("Prefab does not contain component of type "+typeof(T).ToString());
+            throw new System.NullReferenceException("Prefab does not contain component of type "+typeof(T).ToString());
         }
-        
-        objects = new List<T>(size);
-        for( int i = 0; i < size; ++i )
+
+        prefab = _prefab;
+        size = _size;
+
+        //objects = new List<T>(_size);
+        objectStack = new Stack<T>(_size);
+        for (int i = 0; i<_size; ++i )
         {
-            objects.Add( GameObject.Instantiate(prefab).GetComponent<T> );
+            Spawn();
         }    
+    }
+
+    public T GetNext()
+    {
+        // strategy 1: loop through fixed size list with index
+        //   ignores if objects have "lived out their use"
+        //T component = objects[index];
+        //index = index++ % objects.Count;
+
+        //strategy 2: pop a stack, if it's empty, add more
+        if ( objectStack.Count == 0)
+        {
+            Spawn();
+        }
+        T component = objectStack.Pop();
+
+
+        component.gameObject.SetActive(true);
+        return component;
+    }
+
+    public void Return( PoolableBehaviour c ) 
+    {
+        c.gameObject.SetActive(false);
+        objectStack.Push((T)c);
+    }
+
+    private void Spawn()
+    {
+        T c = Object.Instantiate(prefab).GetComponent<T>();
+        // objects.Add(c);
+        c.owner = this;
+        objectStack.Push(c);
     }
 }
 
-public class Gun
+public abstract class PoolableBehaviour : MonoBehaviour
 {
-    
+    public IObjectPooler owner;
+    protected void Recycle()
+    {
+        owner.Return(this);
+    }
 }
 ```
