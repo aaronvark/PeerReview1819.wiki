@@ -23,9 +23,10 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - (**UnityPackage**) [Singleton + Observer Example](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/walking_around.unitypackage)
 
 ## Week 2
-- [Simple Finite State Machine](https://github.com/aaronvark/PeerReview1819/wiki/Simple-FSM)
 - [PolyMorphism Examples](https://github.com/aaronvark/PeerReview1819/wiki/Polymorphism-Examples)
 - [Generics Examples](https://github.com/aaronvark/PeerReview1819/wiki/Generic-Examples)
+- [Simple Finite State Machine](https://github.com/aaronvark/PeerReview1819/wiki/Simple-FSM)
+- [Simple Object Pool](https://github.com/aaronvark/PeerReview1819/wiki/Simple-ObjectPool)
 
 ## Week 3
 
