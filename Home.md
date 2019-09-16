@@ -35,6 +35,8 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 ## Week 3
 - (**UnityPackage**) [Advanced Finite State Machine](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/fsm_example.unitypackage)
+- [Dependency Injection](https://github.com/aaronvark/PeerReview1819/wiki/Dependency-Injection)
+
 ----
 
 # External Sources
@@ -53,6 +55,9 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Article about Object Pools, with considerations and implementation example](https://gameprogrammingpatterns.com/object-pool.html)
 - [Refactoring page on SourceMaking.com](https://sourcemaking.com/refactoring)
 
+# Week 3
+- [SOLID Principles, explained simply!](https://hackernoon.com/solid-principles-530b2cc2badf)
+
 ## Books
- - [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
+- [Game Engine Architecture, Third Edition](https://www.gameenginebook.com/)
 `If you want to know how engines work under the hood, and get your hands dirty!`
