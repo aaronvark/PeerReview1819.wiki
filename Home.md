@@ -15,7 +15,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Finite State Machines & Object Pools](https://docs.google.com/presentation/d/1KPxCh6PnWCeVhQkfDFuEhL3REEoz28YqLNnG5wpMAis/edit?usp=sharing)
 
 ## Week 3
-
+- [SOLID, wait what?](https://docs.google.com/presentation/d/1AnvE7-SP6DWjAIdaPSdOboUiRJoh6OytS24Zr2MVnIs/edit?usp=sharing)
 ----
 
 # Code Snippets
