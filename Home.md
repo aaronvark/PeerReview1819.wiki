@@ -12,12 +12,11 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 ----
 
 # Code Snippets
-
 ## Week 1
 
 ----
 
 # External Sources
-# Week 1
+## Week 1
 - [Unity Editor Scripting Tutorial](https://learn.unity.com/tutorial/editor-scripting#)
 
