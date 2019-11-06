@@ -9,15 +9,11 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 ## Week 1
 - [Kick Off](https://docs.google.com/presentation/d/1TCEs5XxG-Z2MOYfaEBHqZIP9GqRtJ_Op8LNvt5u5FHE/edit?usp=sharing)
 
-## Week 2
-## Week 3
 ----
 
 # Code Snippets
 
 ## Week 1
-## Week 2
-## Week 3
 
 ----
 
@@ -25,5 +21,3 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 # Week 1
 - [Unity Editor Scripting Tutorial](https://learn.unity.com/tutorial/editor-scripting#)
 
-# Week 2
-# Week 3
