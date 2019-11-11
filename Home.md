@@ -17,6 +17,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 ----
 
 # External Sources
-## Week 1
 - [Unity Editor Scripting Tutorial](https://learn.unity.com/tutorial/editor-scripting#)
+- [Visual Explanations of Mathematical Concepts in Video Games](https://www.redblobgames.com/)
+- [Game Programming Patterns (Web)](https://gameprogrammingpatterns.com/contents.html)
 
