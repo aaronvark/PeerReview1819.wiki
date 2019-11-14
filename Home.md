@@ -13,6 +13,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 # Code Snippets
 ## Week 1
+- [Streams & Serializing with Formatters](https://github.com/aaronvark/PeerReview1819/wiki/Streams-&-Serializing-with-Formatters)
 
 ----
 
