@@ -19,6 +19,9 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 # External Sources
 - [Unity Editor Scripting Tutorial](https://learn.unity.com/tutorial/editor-scripting#)
+- [Extending the Unity Editor (hku-devs)](https://www.sandordaemen.nl/blog/unity-3d-extending-the-editor-part-1/)
+- [Making Unreal Extensions (hku-devs)](http://cairansteverink.nl/cairansteverink/#blog)
+- [Making Unreal Extensions (hku-devs 2)](https://www.sandordaemen.nl/blog/creating-an-editor-module-in-unreal-engine-4/)
 - [Visual Explanations of Mathematical Concepts in Video Games](https://www.redblobgames.com/)
 - [Game Programming Patterns (Web)](https://gameprogrammingpatterns.com/contents.html)
 
