@@ -1,4 +1,4 @@
-Here is a quick-and-dirty version of the UI system built on top of the more properly split generation & serialization samples. You'll notice that a lot of the code of those systems is spread around in this code, and this is because those other systems are refactors of this first attempt! *This was added primarily as reference for how to approach the UI side of editing the data* (but **please** split it up properly, which I will also do, and then I will update this)
+Here is a quick-and-dirty version of the UI system built on top of the more properly split generation & reflection samples. You'll notice that a lot of the code of those systems is spread around in this code, and this is because those other systems are refactors of this first attempt! *This was added primarily as reference for how to approach the UI side of editing the data* (but **please** split it up properly, which I will also do, and then I will update this)
 
 ```csharp
 using System.Collections;
