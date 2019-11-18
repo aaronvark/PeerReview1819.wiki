@@ -20,7 +20,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 
 ## Week 2
 - [Code Generation](https://github.com/aaronvark/PeerReview1819/wiki/Code-Generation-Example)
-- [Serialization for Code Generation]()
+- [Serialization for Code Generation](https://github.com/aaronvark/PeerReview1819/wiki/Serialization----Generation-Example)
 
 ----
 
