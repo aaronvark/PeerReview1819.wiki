@@ -14,7 +14,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [UX for Tools](https://docs.google.com/presentation/d/1N_9uEkAWzlNW-VPyhFU6dAcKasp5txB6LtYHy3dISF0/edit?usp=sharing)
 
 ## Week 3
-- [Writing Testable Systems](https://docs.google.com/presentation/d/1X1qDGkpe0RqULkmi2j8AeFTkkNwDj2raEp6TlmYDCSc/edit)
+- [Writing Testable Systems](https://docs.google.com/presentation/d/1X1qDGkpe0RqULkmi2j8AeFTkkNwDj2raEp6TlmYDCSc/edit?usp=drivesdk) 
 ----
 
 # Code Snippets
