@@ -1,4 +1,4 @@
-Below is a basic example of how a strategy pattern could look in Unity.
+Below is a basic example of how a strategy pattern could look in Unity. Important parts are that the class using a strategy instance talks to it through an interface, and that this instance could be changed at runtime. This is a great addition for tool extensibility, because it allows people that use your tools to create their own implementations, and inject them without your tool code needing to change.
 
 ```csharp
 using System.Collections;
