@@ -25,6 +25,7 @@ Welcome to the PeerReview1819 wiki! Here you can find code snippets (they are al
 - [Code Generation](https://github.com/aaronvark/PeerReview1819/wiki/Code-Generation-Example)
 - [Reflection for Code Generation](https://github.com/aaronvark/PeerReview1819/wiki/Reflection-Generation-Example) 
 - (HERE BE DRAGONS)[Unedited UI Example of the above systems](https://github.com/aaronvark/PeerReview1819/wiki/EnumCreator-Example)
+- [Simple Strategy Pattern](https://github.com/aaronvark/PeerReview1819/wiki/Strategy-Pattern-Example)
 ----
 
 # External Sources
