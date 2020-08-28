@@ -29,7 +29,4 @@ public class SomeClass : MonoBehaviour {
 }
 ``` 
 
-Here is a more practical example, which represents an Observer Pattern
-```csharp
-
-```
+[Here is a more practical example, which represents an Observer Pattern](http://pong.hku.nl/~aaron.oostdijk/unity/kgdev1/walking_around.unitypackage)
